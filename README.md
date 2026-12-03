@@ -147,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/priyanshujha7250/Leetcode-question/tree/master/0324-wiggle-sort-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/priyanshujha7250/Leetcode-question/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
